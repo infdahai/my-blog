@@ -1,0 +1,29 @@
+---
+citekey: "kirugaUGGUnifiedGenerativeGeometryModel2026"
+title: "UGG: Unified Generative Geometry Model"
+authors: ["Amani Kiruga", "Zhiyi Li", "Ruojin Cai", "Hansen Lillemark", "Xiaoshan Wu", "Ayush Tewari", "Yilun Du"]
+year: 2026
+venue: "arXiv"
+url: "https://arxiv.org/abs/2611.14440"
+doi: "10.48550/arXiv.2611.14440"
+tags: [paper, embodied-ai, "cs.CV", "cs.LG", "cs.RO"]
+status: unread
+rating:
+created: 2026-11-12
+---
+
+# UGG: Unified Generative Geometry Model
+
+> Amani Kiruga, Zhiyi Li, Ruojin Cai, Hansen Lillemark, Xiaoshan Wu, Ayush Tewari, Yilun Du · 2026
+> [arXiv](https://arxiv.org/abs/2611.14440) · [PDF](https://arxiv.org/pdf/2611.14440)
+
+## Abstract
+
+Understanding 4D scenes is a core challenge in visual intelligence, requiring models to jointly capture scene geometry, appearance, and dynamics from partial observations. However, existing approaches are subdivided into feedforward models for direct geometric prediction, and generative models for visual synthesis. We introduce UGG, a unified framework for 4D scene understanding that jointly models RGB video and geometric representations such as depth and camera pose. By assigning different noise levels across modalities and time, UGG formulates visual generation and geometric prediction as conditional completion within a single generative model. This flexible formulation enables the model to learn from diverse, heterogeneous datasets with different subsets of geometric and visual annotations. Furthermore, our generative formulation enables inference-time search over multiple plausible scene hypotheses, using geometric evidence extracted from observed RGB frames to improve geometric prediction without ground truth geometry. We demonstrate UGG's effectiveness over non-unified baselines across camera-controlled video generation, depth estimation, and camera pose prediction, including in challenging sparse observation settings. Code and visualizations are available at https://ugg-model.github.io/
+
+## TL;DR
+
+Understanding 4D scenes is a core challenge in visual intelligence, requiring models to jointly capture scene geometry, appearance, and dynamics from partial observations. However, existing approaches are subdivided into feedforward models for direct geometric prediction, and generative models for visual synthesis.
+
+## Related
+<!-- [[other-paper-citekey]] -->

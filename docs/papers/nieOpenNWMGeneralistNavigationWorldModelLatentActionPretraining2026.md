@@ -1,0 +1,29 @@
+---
+citekey: "nieOpenNWMGeneralistNavigationWorldModelLatentActionPretraining2026"
+title: "OpenNWM: A Generalist Navigation World Model with Latent Action Pretraining"
+authors: ["Dujun Nie", "Ruiqi Song", "Zixuan Wang", "Hanqing Wang", "Yifan Han", "Baiyong Ding", "Wenzhao Zheng", "Hangbin Wu", "Long Chen"]
+year: 2026
+venue: "arXiv"
+url: "https://arxiv.org/abs/2611.01844"
+doi: "10.48550/arXiv.2611.01844"
+tags: [paper, embodied-ai, "cs.AI", "cs.RO"]
+status: unread
+rating:
+created: 2026-11-04
+---
+
+# OpenNWM: A Generalist Navigation World Model with Latent Action Pretraining
+
+> Dujun Nie, Ruiqi Song, Zixuan Wang, Hanqing Wang, Yifan Han, Baiyong Ding, Wenzhao Zheng, Hangbin Wu, Long Chen · 2026
+> [arXiv](https://arxiv.org/abs/2611.01844) · [PDF](https://arxiv.org/pdf/2611.01844)
+
+## Abstract
+
+Navigation world models predict future observations conditioned on navigation actions to support planning, but their generalization across real-world environments remains constrained by the limited coverage of action-labeled data. Action-free navigation videos provide diverse visual experience, yet lack the recorded actions required for action-conditioned training. We introduce OpenNWM, a generalist navigation world model with latent action pretraining. It learns universal latent actions from large-scale action-free videos through visual prediction pretraining, and further aligns them with physical motions via action-conditioned post-training. To support video pretraining, we curate NavAnywhere, a large-scale action-free navigation video dataset comprising 17.5 million visual observations from 15 heterogeneous sources. It captures navigation by ground robots, humans, and drones, with diverse viewpoints and motion patterns across five broad scene types: residential areas, public and commercial spaces, urban settings, parks, and natural landscapes. Experiments demonstrate improved visual prediction on in-domain and out-of-domain benchmarks, together with improved navigation performance. These results show that latent-action pretraining enables diverse, action-free videos to improve dynamics learning and generalization for open-world navigation.
+
+## TL;DR
+
+Navigation world models predict future observations conditioned on navigation actions to support planning, but their generalization across real-world environments remains constrained by the limited coverage of action-labeled data. Action-free navigation videos provide diverse visual experience, yet lack the recorded actions required for action-conditioned training.
+
+## Related
+<!-- [[other-paper-citekey]] -->
