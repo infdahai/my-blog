@@ -1,0 +1,29 @@
+---
+citekey: "wuALOHALightningLearningFastPreciseManipulation2026"
+title: "ALOHA Lightning: Learning Fast and Precise Manipulation"
+authors: ["John Hua Yao. Qi Wu", "Yihuai Gao", "Chelsea Finn", "Zipeng Fu"]
+year: 2026
+venue: "arXiv"
+url: "https://arxiv.org/abs/2611.21919"
+doi: "10.48550/arXiv.2611.21919"
+tags: [paper, embodied-ai, "cs.AI", "cs.LG", "cs.RO", "eess.SY"]
+status: unread
+rating:
+created: 2026-11-20
+---
+
+# ALOHA Lightning: Learning Fast and Precise Manipulation
+
+> John Hua Yao. Qi Wu, Yihuai Gao, Chelsea Finn, Zipeng Fu · 2026
+> [arXiv](https://arxiv.org/abs/2611.21919) · [PDF](https://arxiv.org/pdf/2611.21919)
+
+## Abstract
+
+Learning from human demonstrations has enabled robots to acquire a wide range of manipulation skills, but learned policies typically execute far slower than ordinary humans. This speed gap is mainly due to lack of an interface for collecting demonstration data at high speed, and the difficulty in training policies that can robustly execute high-speed motions. In this paper, we present ALOHA Lightning (Flash ALOHA), a system for learning fast and precise robotic manipulation. Our system uses kinesthetic teaching to intuitively collect near-human-speed demonstrations on a backdrivable bimanual platform, yielding natural and fast trajectories. We also present a learning pipeline that enables smooth high-speed execution through test-time action smoothing and aligns the visual data distribution between data collection and deployment with masking. Given 50 demonstrations for each task, ALOHA Lightning autonomously completes bimanual tasks such as ball tossing and catching, folding shorts, battery insertion, and bussing tables for over 80% success rates while close to human speed. Project website: https://flash-aloha.github.io/
+
+## TL;DR
+
+Learning from human demonstrations has enabled robots to acquire a wide range of manipulation skills, but learned policies typically execute far slower than ordinary humans. This speed gap is mainly due to lack of an interface for collecting demonstration data at high speed, and the difficulty in training policies that can robustly execute high-speed motions.
+
+## Related
+<!-- [[other-paper-citekey]] -->

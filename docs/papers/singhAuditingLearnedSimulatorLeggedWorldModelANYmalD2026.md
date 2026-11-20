@@ -1,0 +1,29 @@
+---
+citekey: "singhAuditingLearnedSimulatorLeggedWorldModelANYmalD2026"
+title: "Auditing a Learned Simulator for Legged Robots: The Robotic World Model on ANYmal D"
+authors: ["Joyjeet Singh"]
+year: 2026
+venue: "arXiv"
+url: "https://arxiv.org/abs/2611.23118"
+doi: "10.48550/arXiv.2611.23118"
+tags: [paper, embodied-ai, "cs.LG", "cs.RO"]
+status: unread
+rating:
+created: 2026-11-20
+---
+
+# Auditing a Learned Simulator for Legged Robots: The Robotic World Model on ANYmal D
+
+> Joyjeet Singh · 2026
+> [arXiv](https://arxiv.org/abs/2611.23118) · [PDF](https://arxiv.org/pdf/2611.23118)
+
+## Abstract
+
+A legged robot can learn to walk inside a learned simulator: a neural network that predicts the robot's next state and is run forward on its own predictions. They are usually trained and checked one step ahead, although a policy uses them for a hundred steps or more. We audit one published system end to end, without a GPU: the dynamics model of the Robotic World Model (RWM) for the ANYmal D quadruped, and the uncertainty estimate of its follow-up, RWM-U. We rebuilt the model to match the released code's outputs, losses and gradients exactly, measured 101 trained simulators, 200 compressed copies and 38 simulators of three other architectures, and trained policies inside simulators that we tested in a hand-built MuJoCo model of the robot. Training on the model's own rollouts beat one-step training at 368 steps on all ten held-out episodes (registered), although one-step training was better one step ahead. One-step checks therefore misjudge design choices: pruning 30% of the weights kept 90% of the model's skill one step ahead and 39% at 2 s. Ensemble disagreement ranked rollout error well (Spearman +0.90 at 100 steps), yet covered 4.6% of outcomes at one sigma, against 68% for a calibrated estimate, as each network's own variance collapses under the implemented loss. Two checks that need no recorded future ranked some pools of simulators well, but neither was shown better than 8-step error in a primary test. At the robot level, accuracy has not predicted walking: all 18 fine-tuned copies we tested predicted better than the released model one and eight steps ahead, yet 13 gave failing policies, and registered tests of whether any check ranks simulators by their policies were not settled. In a secondary test, running the authors' policy inside each simulator ranked them well. We also report nine of our own claims that we withdrew. Scope: one robot, one gait, simulated data, no hardware.
+
+## TL;DR
+
+A legged robot can learn to walk inside a learned simulator: a neural network that predicts the robot's next state and is run forward on its own predictions. They are usually trained and checked one step ahead, although a policy uses them for a hundred steps or more.
+
+## Related
+<!-- [[other-paper-citekey]] -->
