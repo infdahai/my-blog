@@ -1,0 +1,29 @@
+---
+citekey: "wuDeCoNavActBenchmarkingCollectivePhysicalCapabilityMultiMobile2026"
+title: "DeCoNav-Act: Benchmarking Collective Physical Capability in Multi-Robot Mobile Manipulation"
+authors: ["Yunzi Wu", "Sunyao Zhou", "Xiaotao Zhang", "Yucheng Deng", "Yuehao Huang", "Lin Qian", "Xuanrui Cui", "Xinhai Li", "Chenjia Bai", "Hongqing Chu", "Xuelong Li"]
+year: 2026
+venue: "arXiv"
+url: "https://arxiv.org/abs/2611.32683"
+doi: "10.48550/arXiv.2611.32683"
+tags: [paper, embodied-ai, "cs.RO"]
+status: unread
+rating:
+created: 2026-11-26
+---
+
+# DeCoNav-Act: Benchmarking Collective Physical Capability in Multi-Robot Mobile Manipulation
+
+> Yunzi Wu, Sunyao Zhou, Xiaotao Zhang, Yucheng Deng, Yuehao Huang, Lin Qian, Xuanrui Cui, Xinhai Li, Chenjia Bai, Hongqing Chu, Xuelong Li · 2026
+> [arXiv](https://arxiv.org/abs/2611.32683) · [PDF](https://arxiv.org/pdf/2611.32683)
+
+## Abstract
+
+Robot teams can split workloads or combine complementary bodies, but only if each robot leaves the shared world in a state its teammate can use. Existing multi-robot benchmarks emphasize task allocation and skill sequencing, rarely testing whether the resulting physical states are usable. To evaluate collective physical capability, we introduce DeCoNav-Act, a benchmark for language-guided multi-robot mobile manipulation in a shared physics simulation. Its 350 homogeneous and 150 heterogeneous tasks, each verified by joint reference execution, span two coordination mechanisms: parallel workloads in shared space and physical dependencies in which one robot establishes a condition for a teammate to use. Beyond team success, DeCoNav-Act measures path efficiency and handoff coverage and success, and adds a diagnostic from verified pre-handoff states. Evaluating sensor-grounded adaptations of ASPIRE and RAX and our agent CoMoMa, we find that with GPT-5.6-luna no method completes a task, at most 8.8% of dependencies are reached, and even from pre-handoff states no handoff is completed; with GPT-6.1-sol, CoMoMa establishes the condition in 26.5% of trials, but only 4.1% succeed.
+
+## TL;DR
+
+Robot teams can split workloads or combine complementary bodies, but only if each robot leaves the shared world in a state its teammate can use. Existing multi-robot benchmarks emphasize task allocation and skill sequencing, rarely testing whether the resulting physical states are usable.
+
+## Related
+<!-- [[other-paper-citekey]] -->
