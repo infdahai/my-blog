@@ -1,0 +1,29 @@
+---
+citekey: "chenDidItActuallyHappenBenchmarkingHallucinationsInstructionGuided2026"
+title: "Did It Actually Happen? Benchmarking Hallucinations in Instruction-Guided Procedural Video Understanding"
+authors: ["Zhihang Chen", "Di Wen", "Wenhao Guo", "Haiwen Sun", "Fei Teng", "Chengzhi Wu", "Yufan Chen", "Ruiping Liu", "Junwei Zheng", "Lorenzo Venturoli", "Pramish Paudel", "M. Saquib Sarfraz", "Kailun Yang", "Luc Van Gool", "Danda Pani Paudel", "Kunyu Peng"]
+year: 2026
+venue: "arXiv"
+url: "https://arxiv.org/abs/2612.04816"
+doi: "10.48550/arXiv.2612.04816"
+tags: [paper, embodied-ai, "cs.AI", "cs.CV", "cs.RO"]
+status: unread
+rating:
+created: 2026-12-05
+---
+
+# Did It Actually Happen? Benchmarking Hallucinations in Instruction-Guided Procedural Video Understanding
+
+> Zhihang Chen, Di Wen, Wenhao Guo, Haiwen Sun, Fei Teng, Chengzhi Wu, Yufan Chen, Ruiping Liu, Junwei Zheng, Lorenzo Venturoli, Pramish Paudel, M. Saquib Sarfraz, Kailun Yang, Luc Van Gool, Danda Pani Paudel, Kunyu Peng · 2026
+> [arXiv](https://arxiv.org/abs/2612.04816) · [PDF](https://arxiv.org/pdf/2612.04816)
+
+## Abstract
+
+Multimodal large language models (MLLMs) are increasingly used to understand procedural activities from egocentric videos, often with the help of textual instructions. However, textual instructions may differ from what actually happens in the video, leading models to make claims that are not supported by visual evidence. Moreover, a correct final answer does not necessarily mean that the model has correctly understood the underlying actions. In this paper, we introduce EgoProof, a benchmark designed to investigate these failures in procedural video understanding. EgoProof contains 5,010 multiple-choice and 242 temporal-localization questions from three existing datasets: IMPACT, EgoOops, and HoloAssist. We evaluate models under four textual instruction conditions to measure how their predictions change when the accompanying instructions are neutral, helpful, or misleading. We further introduce Dependency-Complete Accuracy (DCA), which evaluates whether a model correctly answers not only a procedural question but also the underlying visual questions needed to support its answer. Our evaluation of 17 MLLMs reveals substantial weaknesses. Misleading instructions increase the selection of a designated incorrect answer by 42.9-81.3 percentage points (pp) compared to neutral instructions on questions initially answered correctly without instructions. Furthermore, seven hallucination mitigation configurations achieve at most 7.8% DCA under misleading instructions, showing that reducing susceptibility to misleading text does not necessarily improve the understanding of visual evidence. EgoProof provides a benchmark for evaluating both the reliability of procedural judgments and their consistency with the observed video evidence. Data, code, and evaluation tools are available at https://github.com/chen-psi/EgoProof.
+
+## TL;DR
+
+Multimodal large language models (MLLMs) are increasingly used to understand procedural activities from egocentric videos, often with the help of textual instructions. However, textual instructions may differ from what actually happens in the video, leading models to make claims that are not supported by visual evidence.
+
+## Related
+<!-- [[other-paper-citekey]] -->
