@@ -1,0 +1,29 @@
+---
+citekey: "zhangLearningWhatRewardsCannotTeachBallConditionedMotion2026"
+title: "Learning What Rewards Cannot Teach: A Ball-Conditioned Motion Prior for Humanoid Racket Sports"
+authors: ["Kaiyan Zhang", "Yumin Guo", "Jinrui Han", "Kai Han"]
+year: 2026
+venue: "arXiv"
+url: "https://arxiv.org/abs/2612.08939"
+doi: "10.48550/arXiv.2612.08939"
+tags: [paper, embodied-ai, "cs.CV", "cs.RO"]
+status: unread
+rating:
+created: 2026-12-09
+---
+
+# Learning What Rewards Cannot Teach: A Ball-Conditioned Motion Prior for Humanoid Racket Sports
+
+> Kaiyan Zhang, Yumin Guo, Jinrui Han, Kai Han · 2026
+> [arXiv](https://arxiv.org/abs/2612.08939) · [PDF](https://arxiv.org/pdf/2612.08939)
+
+## Abstract
+
+Humanoid robots commonly learn motor skills from human motion data and adapt them to specific tasks through reinforcement learning (RL). In racket sports, robots must decide which stroke to use, when to swing, and where to position themselves based on the incoming ball. However, a motion prior that takes only the body state as input cannot use ball information to guide motion selection. Rewards for successful returns do not fully determine stroke execution, so a policy can succeed with a limited repertoire of motions that depart from human demonstrations. We therefore propose $\textbf{Ball-Conditioned Motion Prior (BaMP)}$, which learns ball-dependent stroke patterns from match videos. We reconstruct 3D ball trajectories and align them with retargeted human motion. Conditioned on both body and ball states, the prior learns to select strokes and adjust swing timing in response to the incoming ball. When this prior guides downstream RL, a central question is which learned motion patterns persist and which are reshaped by task rewards. We develop a theoretical account of this interaction that explains how the prior guides motion choices left underdetermined by rewards and when task optimization drives changes in these patterns. Finally, we build a simulation benchmark covering tennis, table tennis, badminton, and pickleball, with evaluation stratified by difficulty. BaMP achieves the highest task score among the evaluated methods in all four sports and switches between forehand and backhand strokes in response to the incoming ball, without hand-crafted rules or rewards that prescribe stroke selection.
+
+## TL;DR
+
+Humanoid robots commonly learn motor skills from human motion data and adapt them to specific tasks through reinforcement learning (RL). In racket sports, robots must decide which stroke to use, when to swing, and where to position themselves based on the incoming ball.
+
+## Related
+<!-- [[other-paper-citekey]] -->
