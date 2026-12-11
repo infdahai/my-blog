@@ -1,0 +1,29 @@
+---
+citekey: "tarniniSoRoLilyCouplingStrainBasedModelsUnsteadyFlowSoft2026"
+title: "SoRoLily: Coupling Strain-based Models with Unsteady Flow for Soft Robot Simulation"
+authors: ["Mohammed Tarnini", "Mrunal Kanti Mishra", "Tobias Cook", "Francesco Giorgio-Serchi", "Imran Afgan", "Federico Renda"]
+year: 2026
+venue: "arXiv"
+url: "https://arxiv.org/abs/2612.14937"
+doi: "10.48550/arXiv.2612.14937"
+tags: [paper, embodied-ai, "cs.RO"]
+status: unread
+rating:
+created: 2026-12-11
+---
+
+# SoRoLily: Coupling Strain-based Models with Unsteady Flow for Soft Robot Simulation
+
+> Mohammed Tarnini, Mrunal Kanti Mishra, Tobias Cook, Francesco Giorgio-Serchi, Imran Afgan, Federico Renda · 2026
+> [arXiv](https://arxiv.org/abs/2612.14937) · [PDF](https://arxiv.org/pdf/2612.14937)
+
+## Abstract
+
+Predicting underwater soft robot behavior requires capturing how actuation, structural compliance, and unsteady flow jointly determine deformation and hydrodynamic loading. We present SoRoLily, a two-way fluid--structure interaction framework coupling strain-based structural dynamics with WaterLily for soft robot simulation in 2D and 3D. Structural deformation is described by a finite strain basis, whose size can be selected independently of the surface sampling used for fluid coupling. A virtual boundary formulation transfers motion and interaction forces between the moving surface and the fixed Eulerian grid, with distributed loads mapped consistently into the structural coordinates. The framework is assessed through passive-deformation and free-swimming benchmarks. In the Turek--Hron FSI2 benchmark, both horizontal and vertical tip-oscillation amplitudes are reproduced with relative errors below 2.3%. Simulations of a rotating flexible flagellum reveal that structural compliance can reverse the direction of axial thrust, with intermediate stiffness producing the largest positive thrust at higher rotational speeds. Experimental comparisons show that the model captures the flagellum's overall three-dimensional deformation, with local differences along the flexible body. A final demonstration on a branched three-flagella robot combines rigid components, multiple deformable links, prescribed rotary actuation, and load-driven translation in a 47-coordinate structural model. At 60 rpm, the predicted mean swimming speed is approximately 13.0 body lengths per minute, in agreement with the reported experimental speed. SoRoLily provides a computational foundation for investigating the coupled dynamics of soft robots and surrounding flows and opens a path towards the design and shape optimization of underwater soft robotic systems.
+
+## TL;DR
+
+Predicting underwater soft robot behavior requires capturing how actuation, structural compliance, and unsteady flow jointly determine deformation and hydrodynamic loading. We present SoRoLily, a two-way fluid--structure interaction framework coupling strain-based structural dynamics with WaterLily for soft robot simulation in 2D and 3D.
+
+## Related
+<!-- [[other-paper-citekey]] -->
